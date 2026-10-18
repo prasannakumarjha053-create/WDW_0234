@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <title> Experiment 4 </title>
+    </head>
+    <body>
+        <h1>Hotel Room Booking form </h1>
+    <form action="#" method="post"> <!--action is the url where the form data will be submitted
+        and method is the something post hides the input and get shows it on the url-->
+        <label for="name">Full Name:</label> <!--normal name not a url take the cursor to the form
+         and get the answer-->
+        <input type="text" id="name">
+        <!--hightlight for user convienience-->
+        <br>
+        <br>
+        <label for="email">Email:</label>
+        <input type="email" id="email">
+        <br><br>
+        <!--label is the id for label--->
+        <label for="phone">Phone:</label>
+        <input type="tel" id="phone">
+        <br><br>
+        <label for="password">Password:</label>
+        <input type="password" id="password">
+        <br><br>
+        <label for="checkin">Check-in Date:</label>
+        <input type="date" id="checkin">
+        <br><br>
+        <!--not to take input but to select from options-->
+        <label for="roomtype">Room Type:</label>
+        <select id="room">
+            <option value="single">Select a room</option>
+            <option value="single">Single</option>
+            <option value="double">Double</option>
+            <option value="suite">Suite</option>
+            <option value="deluxe">Deluxe</option>
+        </select>
+        <br><br>
+        <label for="Number_of_guest">Number of Guests:</label>
+        <input type="number" id="Number_of_guest" min="1" max="10">
+        <br><br>
+        <label for="specialrequests">Special Requests:</label>
+        <textarea id="specialrequest" rows="4" cols="50"></textarea>
+        <br><br>
+        <input type="submit" value="submit Now">
+        <input type="reset" value="Reset Now">
+    </form>
+</body>
+</html>
