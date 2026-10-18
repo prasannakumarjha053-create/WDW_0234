@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang = "en">    
+    <head>
+        <title>Experiment 5</title>
+    </head>
+    <body>
+        <h1> Student Registration Form </h1>
+<form action ="#" method="post">
+<label for="name"> Full name </label>
+<input type = "text" id="name">
+<br><br>
+<label for = "email">Email :</label>
+<!--" Input's ID " should match " label's for "-->
+<input type="email" id ="email">
+<br><br>
+<label for = "password">Password:</label>
+<input type = "password" id="password">
+<br><br>
+<label> Gender: </label>
+<br>
+<input type="radio" id="male" value="male" name="gender">
+<label for="male">male</label>
+<!--for male-->
+<input type="radio" id="female" value="female" name="gender">
+<label for="female"> female </label>
+<!--for female-->
+<input type="radio" id="other" value="other" name="gender">
+<label for="other"> Other </label>
+<!-- for other --><br><br>
+<label for="course" >Courses : </label>
+<select id="course">
+    <option value="None"> Enter your course here </option>
+    <option value="Bachelor in Tech">B.Tech</option>
+    <option value="Masters in technology">M.tech</option>
+    <option value="Bachelor in Pharmacy">B.pharma</option>
+    <option value="Bachelor in archeology">B.Arch</option>
+</select>
+<br><br>
+<label for = "contact">Contact</label>
+<input id="contact" type="number">
+<br><br>
+<!--Text area for address-->
+<label for = "address">Address : </label>
+<textarea id = "address" rows="5" column="50"> 
+</textarea>
+<br><br>
+<input type = "Submit" value = "register now" >
+<input type = "reset" value = "reset now">
+</form>
+</body>
+</html>
