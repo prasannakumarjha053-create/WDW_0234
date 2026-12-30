@@ -1,0 +1,62 @@
+/* Body Styling */
+body {
+        font-family: "Times New Roman", serif;
+        margin: 2px 19px;
+        background: white;
+}
+
+/* Header Styling */
+
+.container {
+display: flex;
+justify-content:center;
+align-items: flex-start;
+gap: 10px;
+flex-wrap: wrap;
+border: 2px solid black;
+padding: 8px 10px;
+min-height: 160px;
+box-sizing: border-box;
+} 
+
+/* Student Card Styling */
+.card {
+    background: #fff;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0,0.1);
+    padding: 16px;
+    text-align: center;
+}
+.card img {
+    width: 100% ; 
+    height: 150px;
+    object-fit:cover;
+    border-radius:6px;
+    margin-bottom:10px;
+}
+.card p {
+    font-size : 14px;
+    color: #555;
+    margin: 4px 0 ;
+}
+.card h3 {
+    font-size: 18px;
+    margin: 8px 0 ;
+}
+
+.price {
+    font-weight: bold ; 
+    color: #007bff;
+}
+
+/* Responsive Breakpoints */
+@media (max-width:1024px)   {
+    .grid{
+        grid-template-columns : repeat(2 , 1fr);/* 2 columns for tablets */
+    }
+}
+@media (max-width:600px) {
+    .grid {
+        grid-template-columns: 1fr; /* 1 column for mobile */
+    }
+}
