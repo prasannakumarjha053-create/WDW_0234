@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Hotel Room Booking</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="container">
+    <h1>Hotel Room Booking</h1>
+
+    <form action="#" method="post">
+      <!-- Guest Details Section -->
+      <fieldset>
+        <legend>Guest Details</legend>
+
+        <div class="row">
+          <div class="col">
+            <label for="fullname">Full Name</label>
+            <input type="text" id="fullname" name="fullname" value="Anita Verma" required>
+          </div>
+
+          <div class="col">
+            <label for="email">Email Address</label>
+            <input type="email" id="email" name="email" value="anita@example.com" required>
+          </div>
+        </div>
+
+        <div class="row">
+          <div class="col">
+            <label for="pincode">PIN Code</label>
+            <input type="text" id="pincode" name="pincode" value="1100" pattern="[0-9]{6}" required>
+            <small class="error">PIN code must have 6 digits</small>
+          </div>
+
+          <div class="col">
+            <label for="guests">Number of Guests</label>
+            <input type="number" id="guests" name="guests" value="9" min="1" max="6" required>
+            <small class="error">Choose between 1 and 6 guests</small>
+          </div>
+        </div>
+      </fieldset>
+
+      <!-- Stay Details Section -->
+      <fieldset>
+        <legend>Stay Details</legend>
+
+        <div class="row">
+          <div class="col">
+            <label for="checkin">Check-in Date</label>
+            <input type="date" id="checkin" name="checkin" value="2027-03-10" required>
+          </div>
+
+          <div class="col">
+            <label for="checkout">Check-out Date</label>
+            <input type="date" id="checkout" name="checkout" value="2027-03-12" required>
+          </div>
+        </div>
+
+        <div class="col">
+          <label for="room">Room Type</label>
+          <select id="room" name="room" required>
+            <option value="">-- Select a room --</option>
+            <option value="standard">Standard Room</option>
+            <option value="deluxe">Deluxe Room</option>
+            <option value="suite">Executive Suite</option>
+          </select>
+        </div>
+      </fieldset>
+
+      <!-- Buttons -->
+      <div class="buttons">
+        <button type="submit" class="btn-book">Book Now</button>
+        <button type="reset" class="btn-reset">Reset</button>
+      </div>
+    </form>
+  </div>
+
+</body>
+</html>

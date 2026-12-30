@@ -1,0 +1,118 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: #ede5d8;
+  padding: 30px;
+}
+
+.container {
+  max-width: 700px;
+  margin: 0 auto;
+  background-color: #faf7f2;
+  border-top: 4px solid #9c4a27;
+  border-radius: 6px;
+  padding: 25px 30px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+h1 {
+  text-align: center;
+  color: #9c4a27;
+  margin-bottom: 20px;
+  font-size: 26px;
+}
+
+fieldset {
+  border: 1px solid #d5cbbd;
+  border-radius: 5px;
+  padding: 15px 18px;
+  margin-bottom: 18px;
+}
+
+legend {
+  color: #6c6259;
+  font-weight: bold;
+  font-size: 14px;
+  padding: 0 6px;
+}
+
+.row {
+  display: flex;
+  gap: 18px;
+  margin-bottom: 12px;
+}
+
+.col {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+label {
+  font-size: 13px;
+  font-weight: bold;
+  color: #2f2a26;
+  margin-bottom: 5px;
+}
+
+input, select {
+  padding: 8px 10px;
+  font-size: 14px;
+  border: 1px solid #bfb5a6;
+  border-radius: 4px;
+  background-color: #ffffff;
+}
+
+/* Highlights invalid inputs using built-in HTML5 validation */
+input:invalid {
+  border-color: #c84b31;
+  background-color: #fff6f4;
+}
+
+.error {
+  color: #c84b31;
+  font-size: 12px;
+  margin-top: 4px;
+}
+
+.buttons {
+  text-align: center;
+  margin-top: 20px;
+}
+
+button {
+  padding: 10px 22px;
+  font-size: 14px;
+  font-weight: bold;
+  border-radius: 4px;
+  cursor: pointer;
+  margin: 0 6px;
+}
+
+.btn-book {
+  background-color: #9c4a27;
+  color: #ffffff;
+  border: none;
+}
+
+.btn-book:hover {
+  background-color: #7d3a1e;
+}
+
+.btn-reset {
+  background-color: #f0ebe3;
+  color: #2f2a26;
+  border: 1px solid #bfb5a6;
+}
+
+/* Makes it stack cleanly on smaller screens */
+@media (max-width: 600px) {
+  .row {
+    flex-direction: column;
+  }
+}
