@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <title>Assignment 17</title>
+        <style>
+            form {
+                    margin:10px;
+                    padding:10px;
+                    border:2px solid black ;
+                    width: 500px;
+
+            }
+        </style>
+    </head>
+    <body>
+        <form action="https://www.google.com" method="post">
+            <!--name-->
+            <input type="text" id="name" name="name"
+            placeholder="Enter your name" required>
+            <!--name-->
+            <br>
+            <br>
+            <!--telephone-->
+            <input type="tel" id="phone" name="phone"
+            placeholder="Enter your phone number" 
+            pattern="[0-9]{10}"
+            title="enter exactly 10 digits"
+            required>
+            <!--telephone-->
+            <br>
+            <br>
+            <!--email-->
+            <input type="email" id="email" 
+             placeholder="someone@gmail.com"
+             required >
+            <!--email--> 
+            <br>
+            <br>
+            <!--Password-->
+            <input type="password" id="password" name="password"
+            placeholder="Min 6 charectors"
+            min="17" max="32" required>
+            <!--Password-->
+            <br>
+            <br>
+            <!--age-->
+            <input type="number" id="age" name="age"
+            placeholder="Age(17-36)">
+        </form>
+    </body>
+    </html>    
