@@ -1,0 +1,196 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Accessible Page</title>
+  <style>
+    :root {
+      font-family: Arial, Helvetica, sans-serif;
+      color: #202124;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      background: #f5f7fa;
+    }
+
+    .page {
+      width: min(100% - 2rem, 56rem);
+      margin: 2rem auto;
+      padding: 2rem;
+      background: #fff;
+      border: 1px solid #d8e2d8;
+      border-radius: .35rem;
+    }
+
+    .skip-link {
+      position: absolute;
+      left: 1rem;
+      top: -5rem;
+      z-index: 2;
+      padding: .75rem 1rem;
+      background: #fff;
+      color: #123ea8;
+      border: 2px solid currentColor;
+      border-radius: .25rem;
+    }
+
+    .skip-link:focus {
+      top: 1rem;
+    }
+
+    nav {
+      display: flex;
+      gap: 1rem;
+      margin-bottom: 1.5rem;
+    }
+
+    a {
+      color: #123ea8;
+      text-underline-offset: .15em;
+    }
+
+    a:focus-visible,
+    button:focus-visible,
+    input:focus-visible {
+      outline: 3px solid #e28b00;
+      outline-offset: 3px;
+    }
+
+    h1 {
+      margin: 0 0 1.5rem;
+      font: 700 2.25rem Georgia, "Times New Roman", serif;
+      color: #171717;
+    }
+
+    .preview {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      width: min(100%, 21rem);
+      min-height: 3.5rem;
+      padding: .5rem .65rem;
+      border: 1px solid #aaa;
+      border-radius: .2rem;
+      background: #fff;
+    }
+
+    .preview img {
+      display: block;
+      width: 1.5rem;
+      height: 1.5rem;
+    }
+
+    button {
+      min-width: 2.5rem;
+      min-height: 2.5rem;
+      border: 1px solid #888;
+      border-radius: .25rem;
+      background: #f4f4f4;
+      color: #202124;
+      font-size: 1.1rem;
+      cursor: pointer;
+    }
+
+    .search {
+      margin-top: 1.75rem;
+    }
+
+    .search label {
+      display: block;
+      margin-bottom: .5rem;
+      font-size: 1.1rem;
+    }
+
+    .search-row {
+      display: flex;
+      gap: .5rem;
+      max-width: 25rem;
+    }
+
+    input[type="search"] {
+      flex: 1;
+      min-width: 0;
+      min-height: 2.75rem;
+      padding: .55rem .7rem;
+      border: 1px solid #777;
+      border-radius: .2rem;
+      font: inherit;
+    }
+
+    .search button {
+      padding: 0 .9rem;
+    }
+
+    .note {
+      margin-top: 1.5rem;
+      color: #4a4a4a;
+      line-height: 1.5;
+    }
+
+    @media (max-width: 36rem) {
+      .page {
+        margin: 1rem auto;
+        padding: 1.25rem;
+      }
+
+      h1 {
+        font-size: 1.9rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <div class="page">
+    <header>
+      <nav aria-label="Main navigation">
+        <a href="#home" id="home">Home</a>
+        <a href="#help">Help</a>
+      </nav>
+    </header>
+
+    <main id="main-content" tabindex="-1">
+      <h1>Accessible Page</h1>
+
+      <div class="preview" aria-label="Accessibility preview">
+        <img
+          alt="Blue accessibility symbol"
+          src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Crect x='1' y='1' width='22' height='22' rx='2' fill='%23136cb5'/%3E%3Ccircle cx='12' cy='6' r='1.6' fill='white'/%3E%3Cpath d='M6 9h12v2h-4v2l3 6h-2.3L12 14l-2.7 5H7l3-6v-2H6z' fill='white'/%3E%3C/svg%3E"
+        >
+        <button
+          type="button"
+          aria-label="Close accessibility preview"
+          onclick="document.querySelector('.preview').hidden = true"
+        >
+          ×
+        </button>
+      </div>
+
+      <form class="search" role="search" action="#main-content" method="get">
+        <label for="site-search">Search:</label>
+        <div class="search-row">
+          <input
+            type="search"
+            id="site-search"
+            name="q"
+            aria-label="Search this page"
+          >
+          <button type="submit">Search</button>
+        </div>
+      </form>
+
+      <p class="note" id="help">
+        This page uses a clear heading structure, descriptive image text,
+        labeled controls, and a skip link for keyboard navigation.
+      </p>
+    </main>
+  </div>
+</body>
+</html>
