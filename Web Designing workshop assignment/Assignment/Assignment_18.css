@@ -1,0 +1,51 @@
+#label{
+    margin:50px;
+    padding:20px;
+    color:white;
+    background-color:rgb(3, 3, 82);
+    text-align:"center";
+    height:60px;
+}
+#label_heading{
+    text-align:center;
+}
+#div_2{
+    margin-left:350px;
+}
+#div_3{
+    margin-left:350px;
+}
+#caption{
+    text-align:center;
+
+}
+#table{
+    border:2px solid black;
+    border-collapse: collapse;
+    width:500px;
+    td{
+    border:2px solid black;
+    text-align:center;
+    padding:10px;
+}
+    th{
+    border:2px solid black;
+    border-collapse:collapse;
+    background-color:rgb(113, 113, 202);
+    text-align:center;
+    padding:10px;
+}  
+}
+#form{
+    margin-left:350px;
+    width:500px;
+}
+#div_4{
+        background-color:rgb(3, 3, 109);
+        color:white;
+        p
+        {
+            text-align:center;
+        }
+
+}
